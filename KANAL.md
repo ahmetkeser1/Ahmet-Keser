@@ -1,51 +1,65 @@
 # Kanal kararları
 
 ## Kimlik
-- Kanal adı: **Ahmet Keser** (yüz gösterilen kişisel kanal; kanal profili kendi fotoğrafı)
-- Seri adı: **Şarkı Site Olsaydı** (her başlıkta ve açıklamada geçer, hashtag olarak da kullanılır)
+- Kanal adı: **Ahmet Keser** (yüz gösterilen kişisel kanal)
+- Seri adı: **Tarihte Uygulama** (çalışma adı; kesinleşmedi)
 - Platformlar: YouTube Shorts, Instagram Reels, TikTok. Aynı video üçüne de yüklenir.
-- Kanalın gerçek getirisi: tasarımcı olarak kişisel marka ve müşteri. Reklam geliri ikincil.
+- Kanalın gerçek getirisi: tasarımcı olarak kişisel marka ve müşteri. Önce izleyici gelir, müşteri sonra.
 
-## Kanca (sabit, değişmez)
-"[Sanatçı]'nın [Şarkı] şarkısı bir web sitesi olsaydı nasıl görünürdü?"
+## Kanca (sabit kalıp)
+"[Dönem]'de [uygulama türü] uygulaması olsaydı?"
+Örnek: "Osmanlı'da yemek sipariş uygulaması olsaydı?"
 
 ## Fikrin özü
-Şarkıyı tanıtan bir site yapmıyoruz. Şarkı bir şarkı değil de bir web sitesi olarak doğsaydı ne olurdu, onu yapıyoruz. Sitede şarkıdan iz yok: söz, ad, sanatçı, klip görseli, fotoğraf yok. Şarkı yalnızca tasarım kararlarını besler. Site bir şey anlatmaz, bir şey yaşatır.
+Bugünün tanıdık bir uygulamasını, geçmiş bir dönemin gündelik hayatına göre baştan tasarlıyoruz. Zıtlık kancadır: herkesin bildiği bir arayüz, hiç beklenmedik bir dönemin kimliğiyle. Tarih dersi verilmez; dönem bilgisi yalnızca tasarım kararının gerekçesi olarak geçer ("saat yerine vakit koydum").
 
-## Video akışı (sabit kalıp)
-1. Kanca cümlesiyle açılış; aynı anda sitenin yarım saniyelik bir flaşı.
-2. Karar anlatımı: "Şarkıda şunu fark ettim, şu kararı aldım, şuradan esinlendim." En fazla üç karar anlatılır (genelde renk, tipografi, hareket). Her anlatım cümlesinin ekranda bir karşılığı vardır.
-3. Düzeltme anları: "Araç ilk denemede şöyle yaptı, beğenmedim, şöyle düzelttirdim." Bu anlar ayrı bölüm değil, karar anlatımının içinde geçer.
-4. Final: site telefon ekranında, kaydırılarak, animasyonlarıyla gösterilir.
-Hedef süre: 35-45 saniye. Fazlası varsa aynı şarkıdan ikinci video olur.
+## Bizi ayıran üç şey
+Aynı konsepti görsel olarak yapanlar var. Fark izleyiciye gösterilmezse fark yoktur.
+1. **Arayüz çalışır.** Basılır, sepet dolar, ekran değişir. Durağan görsel değildir.
+2. **İzleyici kendisi dener.** Prototip linki açıklamaya konur.
+3. **Kararlar anlatılır.** Sonuç değil, tasarımcının seçimi gösterilir.
+
+## Video akışı
+1. Açılış: kanca sorusu ve aynı anda uygulamanın ilk görüntüsü. İlk iki saniye arayüzündür.
+2. Ekran turu: uygulama telefonda kullanılarak gösterilir. Her ekranda bir tasarım kararı kısaca söylenir ("şurada şu var, çünkü...").
+3. Kapanış: çark döner, sıradaki eşleşme açıklanır.
+Süre: şimdilik en fazla 1 dakika.
+Metni ve metinsel kurguyu Ahmet yazar, kendi sesiyle seslendirir. Claude yalnızca malzemeyi özetler.
+
+## Çark
+- İki çark: dönem ve uygulama türü. Listeler `CARK.md` dosyasındadır.
+- Çark videonun **sonunda** döner; bir sonraki videonun konusunu belirler. Başta dönmez.
+- Çark gerçekten çevrilir. Çarkta yalnızca yapılmaya hazır seçenekler bulunur.
+- Çıkan eşleşme çarktan silinir. İlk videonun eşleşmesi elle seçilir.
+- Yeni dönemleri izleyici önerir; ayda bir yeni dönem açılabilir.
 
 ## Dürüstlük kuralı
-Sitenin yapay zekâyla (Claude Code, GPT görselleri) yapıldığı videoda açıkça söylenir. Kararlar Ahmet'in, üretim aracın. "Ben karar verdim, araç üretti, olmadı tekrar denedim" anlatımı kanalın asıl değeridir.
+- Üretimde yapay zekâ kullanıldığı söylenir. Kararlar Ahmet'in.
+- Ekrandaki her dönem ayrıntısı yayından önce kaynağından doğrulanır. Emin olunmayan ayrıntı ekrana konmaz.
+- Bilinçli tavizler gizlenmez (örneğin okunabilirlik için Latin harfleri).
 
-## Müzik kullanımı
-- Şarkı videoda kısa kullanılır: girişte, gerekirse sonda.
-- Tercih edilen yol: platformun kendi müzik kütüphanesinden eklemek (keşfedilme avantajı, telif güvenliği). Kütüphane sesi bölünemediği için akış buna göre kurulur.
-- Gömülü kullanılırsa Content ID işareti beklenir; süre kısa olsa da "sorun olmaz" diye bir kural yoktur.
-- Sanatçı fotoğrafı, klip görüntüsü, albüm kapağı hiçbir yerde kullanılmaz.
+## Uzak durulacaklar
+- Yakın tarih ve siyasi dönemler.
+- Din ve savaş üzerinden espri. Dönemin gündelik hayatı yeter: yemek, yol, para, alışveriş.
+- Bir halkı ya da dönemi küçümseyen klişe.
+- Gerçek markaların adı, logosu ve arayüzünün birebir kopyası. Uygulama türü tanıdık olur, tasarım özgün olur.
 
-## Şarkı seçimi
-O hafta Türkiye'de ya da dünyada popüler olan şarkı. Şarkı dikkati çeker, süreç izleme sebebi olur. Başlıkta sanatçı ve şarkı adı geçer.
+## Üretim sırası (her video için)
+1. Dönemin `KIMLIK.md` dosyası yoksa yazılır (`DONEM-OKUMA.md`). Varsa yeniden kullanılır.
+2. Uygulamanın `BRIEF.md` dosyası yazılır: ekran listesi, her ekranda gösterilecek tasarım kararı.
+3. Ayrıntılar doğrulanır.
+4. Asetler üretilir: ikonlar Figma'da vektör; dokular ve zeminler GPT ile, dönemin tek malzeme tanımıyla.
+5. Ekranlar Figma'da çizilir, prototip bağlanır.
+6. Prototip telefonda kaydedilir. Seslendirme eklenir.
+7. Video yayınlanır, prototip linki açıklamaya konur.
 
-## Üretim sırası (her şarkı için)
-1. Şarkıyı oku (SARKI-OKUMA.md), BRIEF.md yaz.
-2. Siteyi yer tutucu görsellerle kur, hareketi oturt. İlk teslim yalnızca iki bölüm; "oha" testi burada yapılır.
-3. GPT'den asetleri üret (istemler Claude ile yazılır, tek malzeme tanımıyla), yer tutucularla değiştir.
-4. Siteyi yayına al (Vercel, her klasör ayrı proje). Video açıklamasına link konur.
-5. Ekran kaydı: prompt yapıştırma anı, ilk çıktı, düzeltmeler, final kaydırma.
-6. Seslendirme Ahmet'in kendi sesi; metin birlikte yazılır.
+## Araçlar
+- Tasarım ve prototip: Figma. Kod yok; yalnızca Figma'nın yapamadığı bir şey çıkarsa koda dönülür.
+- Karar ve planlama: Claude.
+- Doku ve zemin görselleri: GPT.
 
-## Çıta
-Referans seviye: ysuriadesign.co (tam ekran, sinematik, az yazı, kaydırdıkça dönüşen dünya, pürüzsüz geçişler). 3D şart değil; 2D katmanlı parallax ile aynı his hedeflenir. Pinterest/Behance tarzı "güzel ama durağan" site yapılmaz. Bu seviye tutmuyorsa video yayınlanmaz.
-
-## Repo yapısı
-Tek repo, her şarkı kendi klasöründe. `sablon/` yeni şarkıların başlangıç noktası. Claude Code her zaman şarkı klasörünün içinde açılır.
-
-## Beklenen zorluklar
-- İlk çıktı hep fazla yumuşak ve "web sitesi gibi" olur; her site 3-5 tur düzeltme ister. Üretim süresine baştan yazılır.
-- GPT görselleri tutarsız ışık ve dokuda gelir; her şarkı için tek "malzeme tanımı" yazılıp tüm istemlere eklenir. Sahne değil parça üretilir (arka plan, orta katman, ön plan nesneleri ayrı ayrı).
-- Seslendirme ile şarkı çakışmasın: giriş cümlesi ses, sonra müzik ve görsel.
+## Açık kararlar
+- Seri adı kesin mi?
+- Video süresi (şimdilik 1 dakika).
+- Müzik ve ses kullanımı.
+- Kapak ve başlık kalıbı.

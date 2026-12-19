@@ -1,11 +1,11 @@
-# Ahmet Keser — Şarkı Site Olsaydı
+# Ahmet Keser — Tarihte Uygulama
 
-Bir şarkı web sitesi olsaydı nasıl görünürdü? Bu repo, "Şarkı Site Olsaydı" serisinde yapılan sitelerin kütüphanesidir. Her şarkı kendi klasöründe, kendi başına çalışan bir projedir.
+Bugünün uygulamaları geçmişte olsaydı nasıl görünürdü? Bu repo, "Tarihte Uygulama" kısa video serisinin karar ve kimlik kütüphanesidir. Tasarımlar Figma'da yapılır; burada kod yok, kararlar var.
 
-- `KANAL.md` — kanalın kalıcı kararları (ad, seri, kanca, video akışı, kurallar)
-- `SARKI-OKUMA.md` — bir şarkıyı tasarım kararlarına çevirme yöntemi
-- `CLAUDE.md` — Claude Code'un her sitede uyduğu teknik ve hareket kuralları
-- `sablon/` — yeni şarkı için başlangıç iskeleti
-- `toz-pembe/` — ilk site (Manifest, Toz Pembe)
+- `KANAL.md` — kanalın kalıcı kararları (kanca, video akışı, ayrışma, kurallar, açık kararlar)
+- `CARK.md` — dönem ve uygulama listeleri, yapılan eşleşmeler
+- `DONEM-OKUMA.md` — bir dönemi tasarım kimliğine çevirme yöntemi
+- `CLAUDE.md` — Claude ile çalışırken uyulan kurallar
+- `donemler/` — her dönemin klasörü: bir kez yazılan `KIMLIK.md` ve o dönemde yapılan her uygulamanın klasörü
 
-Yeni şarkı için: `sablon/` klasörünü kopyala, şarkı adıyla yeniden adlandır, içine `BRIEF.md` ve `PROMPT.md` yaz, Claude Code'u o klasörün içinde aç.
+Bu repo daha önce "Şarkı Site Olsaydı" serisini tutuyordu. O seri bırakıldı; dosyaları git geçmişinde duruyor.
