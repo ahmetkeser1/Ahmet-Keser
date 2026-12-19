@@ -50,6 +50,19 @@ Anlatım: "Siteyi bölüm bölüm kurdum: şeker, yakınlık, damla, zehir, boş
 ## Etkileşim
 İmleç bir kalp; kaydırma ilerledikçe içi pembeden yeşile döner. Mobilde imleç yok; aynı renk geçişi ekranın kenar parlamasında olur. Butonlar önce "evet" der, sonra "vazgeç" der ama vazgeçmeye izin vermez.
 
+## Ses
+Sitenin sesi şarkı değil; sitenin kendi ses dünyası. Ses dosyası yok, tamamı kodla (Web Audio API) üretilir; telif ve aset gerekmez. "Sesli gir" butonu, telefonların sesi başlatmak için istediği dokunuşu da sağlar.
+- **Kapı:** sessiz; ses yalnızca "sesli gir" ile başlar.
+- **Şeker:** nesneler gelirken kısa, tiz plastik "pat" sesleri; arkada nefes ritmiyle şişip sönen yumuşak bir uğultu.
+- **Yakınlık:** uğultu yaklaşır, yoğunlaşır.
+- **Damla:** uğultunun perdesi hafifçe kayar; ses bozulmaya başlar.
+- **Zehir:** ses boğuklaşır ve yavaşlar (filtre kapanır, perde düşer).
+- **Boşluk:** sessizlik.
+
+Ses ilk teslimde yok; hareket oturduktan sonra ayrı adımda denenir. Kulağa ucuz ya da "8-bit oyun" gibi gelirse çıkarılır, "sessiz gir" kalır. Final ekran kaydı sessiz alınır ya da site sesi kısık tutulur; arkadaki şarkıyla çakışmamalı.
+
+Anlatım: "Sitenin sesini de kodla ürettim, şarkıyı değil. Pembe zehirlendikçe ses de bozuluyor."
+
 ## GPT aset listesi
 Hepsi düz zeminde, ayrı ayrı, aynı malzeme tanımıyla üretilir. Dosya adları sabittir; yer tutucular bu adlarla kurulur, sonra yalnızca dosya değişir.
 

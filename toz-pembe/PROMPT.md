@@ -10,7 +10,7 @@ Bu klasörde Vite + vanilla JS projesi kur: GSAP + ScrollTrigger ve Lenis kurulu
 
 Bu ilk teslimde yalnızca **Kapı** ve **Şeker** bölümlerini yap:
 
-- Kapı: Yükleme ekranı. Pembe yüzey yavaşça parlıyor, kısa bir davet cümlesi (yer tutucu metin), "sesli gir / sessiz gir" iki buton. Seçim yapılınca Şeker bölümüne geçilir.
+- Kapı: Yükleme ekranı. Pembe yüzey yavaşça parlıyor, kısa bir davet cümlesi (yer tutucu metin), "sesli gir / sessiz gir" iki buton. Seçim yapılınca Şeker bölümüne geçilir. Bu teslimde ses yok: ses dosyası ya da Web Audio kodu ekleme; seçimi yalnızca bir değişkende sakla, ses sonraki adımda eklenecek.
 - Şeker: Tam ekran, pin'li. Ekranı dolduran yuvarlak pembe plastik nesneler; şimdilik yer tutucu olarak pembe daireler ve kalp SVG'leri. Üç katman parallax (arka plan yavaş, orta katman orta, ön plan hızlı). Nesneler hep birlikte nefes alır gibi hareket eder. Kaydırmaya bağlı scrub; kendi kendine akmaz.
 
 Hareket: enerji yüksek. Süreler 0.3-0.5 sn, easing sıçramalı (back.out, hafif elastic). Elemanlar süzülmez, sert gelir; opaklıkla birlikte ölçek ve konum da değişir.
