@@ -11,7 +11,7 @@ Bugünün tanıdık bir uygulamasını geçmiş bir dönemin gündelik hayatına
 - Kısa, net ve veriye dayalı yazılır.
 - Mevcut dosyalar sorulmadan değiştirilmez.
 - Bir seferde tek iş; adım adım ilerlenir.
-- Videonun metnini ve metinsel kurgusunu Ahmet yazar. Claude metin yazmaz, malzemeyi özetler.
+- Videonun metni ve kurgusu Ahmet ile birlikte yazılır; son söz Ahmet'indir. Anlatım sade olur, izleyici teknik bilgiye boğulmaz.
 
 ## Adlandırma ve yazım
 - Ekran, bölüm ve katman adlarında numara kullanılmaz; yalnızca isim.
