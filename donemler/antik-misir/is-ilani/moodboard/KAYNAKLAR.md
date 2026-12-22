@@ -18,26 +18,6 @@ Lisans: Listedeki her eser müzenin API kaydında kamu malı işaretlidir (`isPu
 - Lisans: CC0 (kamu malı)
 - Not: Yazı cetvelle çekilmiş satır ve sütunların içinde duruyor; metnin içeriği müze kaydında açıklanmıyor.
 
-### ostrakon-isci-adlari.jpg
-- Kare: Zemin
-- Eser: İşçi adları listesi olan hiyeratik ostrakon; Krallar Vadisi
-- Tür: özgün parça
-- Tarih: MÖ yaklaşık 1300-1080
-- Müze no: 09.184.720
-- Bağlantı: https://www.metmuseum.org/art/collection/search/561361
-- Lisans: CC0 (kamu malı)
-- Not: Üstünde gerçek bir işçi adı listesi var; mürekkep yer yer solmuş.
-
-### ostrakon-hiyeratik-satirlar.jpg
-- Kare: Zemin
-- Eser: Hiyeratik ostrakon; Krallar Vadisi
-- Tür: özgün parça
-- Tarih: MÖ yaklaşık 1200-1080
-- Müze no: 09.184.703
-- Bağlantı: https://www.metmuseum.org/art/collection/search/561345
-- Lisans: CC0 (kamu malı)
-- Not: Kırık kenar ve katman katman kalkan taş yüzeyi en açık burada görünüyor.
-
 ### palet-amenemopet.jpg
 - Kare: Renk
 - Eser: Vezir Amenemopet'in boya paleti; ahşap ve boya
@@ -47,16 +27,6 @@ Lisans: Listedeki her eser müzenin API kaydında kamu malı işaretlidir (`isPu
 - Bağlantı: https://www.metmuseum.org/art/collection/search/547707
 - Lisans: CC0 (kamu malı)
 - Not: Gözlerde boya kalıntıları duruyor; kırmızı, yeşil, beyaz ve siyah tonlar seçiliyor.
-
-### palet-amenemopet-diger-aci.jpg
-- Kare: Renk
-- Eser: Vezir Amenemopet'in boya paleti; ahşap ve boya
-- Tür: özgün parça
-- Tarih: MÖ yaklaşık 1427-1396
-- Müze no: 48.72
-- Bağlantı: https://www.metmuseum.org/art/collection/search/547707
-- Lisans: CC0 (kamu malı)
-- Not: Aynı paletin ters yönden çekimi; ayrı bir eser değil.
 
 ### bant-sebekhotep.jpg
 - Kare: Süsleme
@@ -68,26 +38,6 @@ Lisans: Listedeki her eser müzenin API kaydında kamu malı işaretlidir (`isPu
 - Lisans: CC0 (kamu malı)
 - Not: Bant hem sol kenarda hem sağdaki yazı sütununun yanında; sarı, kırmızı ve gri mavi dikdörtgenleri siyah beyaz ince çizgiler ayırıyor.
 
-### bant-nebamun.jpg
-- Kare: Süsleme
-- Eser: Nebamun mezarından işlik ve bahçe sahnesi; Charles K. Wilkinson kopyası
-- Tür: müze kopyası; özgün fotoğraftan kırpıldı
-- Tarih: Kopya 1928; özgünü MÖ yaklaşık 1396-1347
-- Müze no: 30.4.57
-- Bağlantı: https://www.metmuseum.org/art/collection/search/545114
-- Lisans: CC0 (kamu malı)
-- Not: Bant hem frizin altında yatay hem sağ kenarda dikey ilerliyor.
-
-### bant-nakht.jpg
-- Kare: Süsleme
-- Eser: Nakht'ın sunu odası, kuzey duvar (TT 52); Lancelot Crane kopyası
-- Tür: müze kopyası; özgün fotoğraftan kırpıldı
-- Tarih: Kopya 1909-1910; özgünü MÖ yaklaşık 1410-1370
-- Müze no: 15.5.19f
-- Bağlantı: https://www.metmuseum.org/art/collection/search/548582
-- Lisans: CC0 (kamu malı)
-- Not: Bant sahneyi üstten ve soldan çerçeveliyor, köşe dönüşü görülüyor.
-
 ### tahil-olcumu-menna.jpg
 - Kare: Nesne
 - Eser: Menna mezarından hasat sahneleri (TT 69); Charles K. Wilkinson kopyası
@@ -97,16 +47,6 @@ Lisans: Listedeki her eser müzenin API kaydında kamu malı işaretlidir (`isPu
 - Bağlantı: https://www.metmuseum.org/art/collection/search/548574
 - Lisans: CC0 (kamu malı)
 - Not: Eğilen adamlar ölçekle tahıl alıyor, yazıcılar kaydediyor; ölçek ve kayıt aynı karede.
-
-### tahil-olcumu-nakht.jpg
-- Kare: Nesne
-- Eser: Nakht'ın sunu odası, doğu duvar güney yarısı (TT 52); Norman de Garis Davies kopyası
-- Tür: müze kopyası; özgün fotoğraftan kırpıldı
-- Tarih: Kopya 1908-1910; özgünü MÖ yaklaşık 1410-1370
-- Müze no: 15.5.19b
-- Bağlantı: https://www.metmuseum.org/art/collection/search/548438
-- Lisans: CC0 (kamu malı)
-- Not: Alt sırada tek kişi ölçekle tahıl alıyor; ölçek kutusu sade ve küçük.
 
 ## Esin
 
