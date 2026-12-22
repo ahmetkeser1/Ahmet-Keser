@@ -1,6 +1,6 @@
 # Çalışma kuralları: "Tarihte Uygulama"
 
-Bu repo "Tarihte Uygulama" serisinin karar ve kimlik kütüphanesidir. Tasarımlar Figma'da yapılır. Başlamadan önce `KANAL.md`, `CARK.md` ve `DONEM-OKUMA.md` okunur.
+Bu repo "Tarihte Uygulama" serisinin karar ve kimlik kütüphanesidir. Tasarımlar Figma'da yapılır. Başlamadan önce `KANAL.md`, `SUREC.md`, `CARK.md` ve `DONEM-OKUMA.md` okunur. Her video `SUREC.md` sırasıyla yapılır.
 
 ## Ne yapıyoruz
 Bugünün tanıdık bir uygulamasını geçmiş bir dönemin gündelik hayatına göre baştan tasarlıyoruz. Çıktı, Figma'da çalışan bir prototiptir ve kısa videoda gösterilir.

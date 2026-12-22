@@ -23,7 +23,7 @@ Aynı konsepti görsel olarak yapanlar var. Fark izleyiciye gösterilmezse fark 
 1. Açılış: kanca sorusu ve aynı anda uygulamanın ilk görüntüsü. İlk iki saniye arayüzündür.
 2. Ekran turu: uygulama telefonda kullanılarak gösterilir. Her ekranda bir tasarım kararı kısaca söylenir ("şurada şu var, çünkü...").
 3. Kapanış: çark döner, sıradaki eşleşme açıklanır.
-Süre: şimdilik en fazla 1 dakika.
+Süre: en fazla 1,5 dakika.
 Metin ve kurgu Ahmet ile Claude tarafından birlikte yazılır; son söz Ahmet'indir. Ahmet kendi sesiyle seslendirir. Tasarım kararları herkesin anlayacağı sade bir dille, her karar tek cümleyle anlatılır.
 
 ## Çark
@@ -45,13 +45,7 @@ Metin ve kurgu Ahmet ile Claude tarafından birlikte yazılır; son söz Ahmet'i
 - Gerçek markaların adı, logosu ve arayüzünün birebir kopyası. Uygulama türü tanıdık olur, tasarım özgün olur.
 
 ## Üretim sırası (her video için)
-1. Dönemin `KIMLIK.md` dosyası yoksa yazılır (`DONEM-OKUMA.md`). Varsa yeniden kullanılır.
-2. Uygulamanın `BRIEF.md` dosyası yazılır: ekran listesi, her ekranda gösterilecek tasarım kararı.
-3. Ayrıntılar doğrulanır.
-4. Asetler üretilir: ikonlar Figma'da vektör; dokular ve zeminler GPT ile, dönemin tek malzeme tanımıyla.
-5. Ekranlar Figma'da çizilir, prototip bağlanır.
-6. Prototip telefonda kaydedilir. Seslendirme eklenir.
-7. Video yayınlanır, prototip linki açıklamaya konur.
+`SUREC.md` dosyasındaki sıra izlenir.
 
 ## Araçlar
 - Tasarım ve prototip: Figma. Kod yok; yalnızca Figma'nın yapamadığı bir şey çıkarsa koda dönülür.
@@ -60,6 +54,5 @@ Metin ve kurgu Ahmet ile Claude tarafından birlikte yazılır; son söz Ahmet'i
 
 ## Açık kararlar
 - Seri adı kesin mi?
-- Video süresi (şimdilik 1 dakika).
 - Müzik ve ses kullanımı.
 - Kapak ve başlık kalıbı.
