@@ -24,7 +24,7 @@ Aynı konsepti görsel olarak yapanlar var. Fark izleyiciye gösterilmezse fark 
 2. Ekran turu: uygulama telefonda kullanılarak gösterilir. Her ekranda bir tasarım kararı kısaca söylenir ("şurada şu var, çünkü...").
 3. Kapanış: çark döner, sıradaki eşleşme açıklanır.
 Süre: şimdilik en fazla 1 dakika.
-Metni ve metinsel kurguyu Ahmet yazar, kendi sesiyle seslendirir. Claude yalnızca malzemeyi özetler.
+Metin ve kurgu Ahmet ile Claude tarafından birlikte yazılır; son söz Ahmet'indir. Ahmet kendi sesiyle seslendirir. Tasarım kararları herkesin anlayacağı sade bir dille, her karar tek cümleyle anlatılır.
 
 ## Çark
 - İki çark: dönem ve uygulama türü. Listeler `CARK.md` dosyasındadır.
