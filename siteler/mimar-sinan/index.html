@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinan, Hassa Mimarları Ocağı</title>
+<meta name="claude:search" content="Mimar Sinan'ın bugün çalışan bir mimarlık ofisi varmış gibi hazırlanmış portfolyo sitesinin açılış ekranı. Ziyaretçi büyük Sinan başlığını, Süleymaniye fotoğrafının üstünden geçen ışığı ve üç seçilmiş işi görür. Taş rengi zemin, ince kitap serifi, sakin bir mimarlık sitesi. Bir tasarım çalışması.">
+<style>
+/* Plan: taş zemin, kurşun mürekkep, tek ince çizgi. Hareket yalnızca dikey, hiçbir şey belirerek gelmez. */
+@font-face{font-family:"Newsreader";font-weight:300;font-display:swap;src:url(fonts/newsreader-latin-ext-300-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113}
+@font-face{font-family:"Newsreader";font-weight:300;font-display:swap;src:url(fonts/newsreader-latin-300-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Newsreader";font-weight:400;font-display:swap;src:url(fonts/newsreader-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113}
+@font-face{font-family:"Newsreader";font-weight:400;font-display:swap;src:url(fonts/newsreader-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Hanken Grotesk";font-weight:500;font-display:swap;src:url(fonts/hanken-grotesk-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113}
+@font-face{font-family:"Hanken Grotesk";font-weight:500;font-display:swap;src:url(fonts/hanken-grotesk-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+:root{--tas:#EFE9E0;--murekkep:#2A2A2C;--golge:#655D59;--kutu:#D9D0C4;--yan:24px;--ust:48px;--alt:96px;--egri:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box}
+html{background:var(--tas)}
+body{margin:0;background:var(--tas);color:var(--murekkep);font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.sayfa{max-width:430px;margin:0 auto}
+.etiket{font-family:"Hanken Grotesk",system-ui,sans-serif;font-weight:500;font-size:13px;line-height:1.3}
+.soluk{color:var(--golge)}
+.cetvel{height:1px;background:var(--murekkep);border:0;margin:0}
+.perde{overflow:hidden}
+.perde>*{display:block;transform:translateY(110%);animation:yuksel .6s var(--egri) forwards;animation-delay:var(--g,0s)}
+.bekle .perde>*{animation-play-state:paused}
+@keyframes yuksel{to{transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.perde>*{transform:none}}
+</style>
+</head>
+<body>
+<main class="sayfa">
+
+<style>
+.acilis{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:32px;padding:var(--ust) var(--yan) var(--alt)}
+.ust-satir{display:flex;justify-content:space-between}
+.gorsel{position:relative;overflow:hidden;aspect-ratio:342/296;background:var(--kutu)}
+.gorsel img{display:block;width:100%;height:100%;object-fit:cover;filter:brightness(.88) saturate(.85)}
+.isik{position:absolute;left:0;right:0;top:0;height:70%;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(180deg,rgba(255,243,224,0) 0%,rgba(255,243,224,.5) 45%,rgba(255,243,224,.5) 55%,rgba(255,243,224,0) 100%);transform:translateY(var(--isik,45%))}
+.baslik-blok{display:grid;gap:16px}
+h1{margin:0;font-weight:300;font-size:calc((min(100vw,430px) - 2*var(--yan))*.45);line-height:.92;letter-spacing:-.03em;padding-top:.06em}
+.alt-baslik{font-size:18px;line-height:1.3;margin:0}
+.is-satiri{display:flex;justify-content:space-between;align-items:baseline;margin:0}
+.govde{margin:0}
+</style>
+<section class="acilis" aria-label="Açılış">
+  <div class="ust-satir etiket">
+    <div class="perde" style="--g:.05s"><span>Hassa Mimarları Ocağı</span></div>
+    <div class="perde" style="--g:.1s"><span class="soluk">İstanbul</span></div>
+  </div>
+  <div class="gorsel">
+    <img src="img/suleymaniye.jpg" alt="Süleymaniye Camii'nin dış görünüşü, kubbeler ve iki minare" width="691" height="598">
+    <div class="isik" id="isik" aria-hidden="true"></div>
+  </div>
+  <div class="baslik-blok">
+    <div class="perde" style="--g:.15s"><h1>Sinan</h1></div>
+    <div class="perde" style="--g:.3s"><p class="alt-baslik">Mimarbaşı, 1538'den beri</p></div>
+    <hr class="cetvel">
+    <div class="perde" style="--g:.4s"><p class="is-satiri"><span>Selimiye</span><span class="soluk">Edirne, 1575</span><span class="etiket">Usta</span></p></div>
+    <div class="perde" style="--g:.5s"><p class="govde">Sarayın ve vezirlerin ısmarladığı yapıları üstleniriz: camiler, köprüler, hamamlar, su yolları.</p></div>
+  </div>
+</section>
+
+<style>
+.isler{padding:var(--ust) var(--yan) var(--alt)}
+.isler h2{margin:0 0 24px}
+.isler ol{list-style:none;margin:0;padding:0}
+.isler li{border-top:1px solid var(--murekkep)}
+.isler li:last-child{border-bottom:1px solid var(--murekkep)}
+.is{display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:baseline;padding:20px 0 24px;margin:0}
+.is .ad{font-size:32px;line-height:1.1;font-weight:300;letter-spacing:-.01em}
+.is .yer{grid-column:1}
+</style>
+<section class="isler bekle" aria-labelledby="isler-baslik">
+  <div class="perde"><h2 class="etiket" id="isler-baslik">Seçilmiş işler</h2></div>
+  <ol>
+    <li><div class="perde" style="--g:.05s"><p class="is"><span class="ad">Şehzade</span><span class="etiket">Çırak</span><span class="yer soluk">İstanbul, 1548</span></p></div></li>
+    <li><div class="perde" style="--g:.12s"><p class="is"><span class="ad">Süleymaniye</span><span class="etiket">Kalfa</span><span class="yer soluk">İstanbul, 1557</span></p></div></li>
+    <li><div class="perde" style="--g:.19s"><p class="is"><span class="ad">Selimiye</span><span class="etiket">Usta</span><span class="yer soluk">Edirne, 1575</span></p></div></li>
+  </ol>
+</section>
+
+<style>
+.kunye{padding:0 var(--yan) var(--ust);font-size:12px}
+.kunye p{margin:0 0 4px}
+</style>
+<footer class="kunye etiket soluk">
+  <p>Bu sayfa bir tasarım çalışmasıdır.</p>
+  <p>Fotoğraf: Süleymaniye, 1890 dolayı, kamu malı.</p>
+</footer>
+
+</main>
+<script>
+// Işığın geçişi: açılışta bir kez yukarıdan iner, sonra kaydırmayı izler. Yalnızca dikey hareket.
+(function () {
+  var isik = document.getElementById('isik');
+  var azalt = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var BAS = -110, DUR = 45, SON = 150; // yüzde, ışık şeridinin kendi yüksekliğine göre
+  if (azalt) { isik.style.setProperty('--isik', DUR + '%'); }
+  else {
+    var t0 = null, SURE = 2600, bitti = false;
+    function yumusak(x) { return 1 - Math.pow(1 - x, 3); }
+    function kaydirma() {
+      var oran = Math.min(1, Math.max(0, window.scrollY / (window.innerHeight * 0.9)));
+      isik.style.setProperty('--isik', (DUR + (SON - DUR) * oran) + '%');
+    }
+    function adim(t) {
+      if (t0 === null) t0 = t;
+      var x = Math.min(1, (t - t0) / SURE);
+      isik.style.setProperty('--isik', (BAS + (DUR - BAS) * yumusak(x)) + '%');
+      if (x < 1) requestAnimationFrame(adim); else { bitti = true; kaydirma(); }
+    }
+    isik.style.setProperty('--isik', BAS + '%');
+    requestAnimationFrame(adim);
+    var bekliyor = false;
+    window.addEventListener('scroll', function () {
+      if (!bitti || bekliyor) return;
+      bekliyor = true;
+      requestAnimationFrame(function () { bekliyor = false; kaydirma(); });
+    }, { passive: true });
+  }
+  // İşler bölümü görünür olunca satırlar çizginin arkasından yükselir.
+  var bolum = document.querySelector('.isler');
+  if (azalt || !('IntersectionObserver' in window)) { bolum.classList.remove('bekle'); }
+  else {
+    var goz = new IntersectionObserver(function (g) {
+      g.forEach(function (e) { if (e.isIntersecting) { bolum.classList.remove('bekle'); goz.disconnect(); } });
+    }, { threshold: 0.15 });
+    goz.observe(bolum);
+  }
+})();
+</script>
+</body>
+</html>
