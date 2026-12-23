@@ -18,26 +18,6 @@ Bilet jetonu için kullanılabilir lisanslı görsel bulunamadı. Üstünde harf
 - Lisans: Fotoğraf yaşı nedeniyle kamu malı sayılır; kütüphane sayfası açılmadığı için hak kaydı okunamadı. Aynı serinin 2020680824 numaralı karesinde "No known restrictions on publication" yazıyor
 - Not: Taş sıralar tek merkezden açılan yaylar çiziyor, merdivenler onları dilimlere bölüyor.
 
-### basamaklar-epidauros-yakin.jpg
-- Kare: Zemin
-- Eser: Epidauros tiyatrosu, üst sıralardan; Keystone View Company fotoğrafı
-- Tür: eski stereo fotoğrafın tek karesi
-- Tarih: Fotoğraf 1906; yapı MÖ yaklaşık 340-300 (https://ancienttheatrearchive.com/theatre/epidaurus-modern-epidauros-argolis-greece)
-- Yer: Library of Congress, 2018650395
-- Bağlantı: https://www.loc.gov/item/2018650395/
-- Lisans: Kamu malı sayılır; kütüphane kaydı: "No known restrictions on publication"
-- Not: Taş yüzeyi, basamak kenarı ve merdiven önde yakından görülüyor; oturan üç kişi o günün ziyaretçileri.
-
-### basamaklar-dionysos.jpg
-- Kare: Zemin
-- Eser: Atina Dionysos tiyatrosu
-- Tür: eski fotoğraf; kenarlıkları kırpıldı
-- Tarih: Fotoğraf 1850-1880 arası; taş oturma yeri MÖ yaklaşık 342-326, sonradan değişmiş (https://diazoma.gr/en/theaters/theatre-of-dionysos/)
-- Yer: Library of Congress, 94513469
-- Bağlantı: https://www.loc.gov/item/94513469/
-- Lisans: Kamu malı sayılır; kütüphane kaydı: "No known restrictions on publication in the U.S."
-- Not: Kırık ve düzensiz sıralar görülüyor; öndeki kulübe 19. yüzyıldan.
-
 ### vazo-siyah-figur-kosucular.jpg
 - Kare: Renk
 - Eser: Panathenaia ödül amforası, siyah figürlü; Atina
@@ -47,26 +27,6 @@ Bilet jetonu için kullanılabilir lisanslı görsel bulunamadı. Üstünde harf
 - Bağlantı: https://www.metmuseum.org/art/collection/search/254864
 - Lisans: CC0 (kamu malı)
 - Not: Turuncu kil üstünde siyah siluetler var; dönemin içinde kalan geç bir siyah figür örneği.
-
-### vazo-siyah-figur-atlilar.jpg
-- Kare: Renk
-- Eser: Panathenaia ödül amforası, siyah figürlü; Atina
-- Tür: özgün parça
-- Tarih: MÖ yaklaşık 490
-- Yer: The Metropolitan Museum of Art, 56.171.3
-- Bağlantı: https://www.metmuseum.org/art/collection/search/254861
-- Lisans: CC0 (kamu malı)
-- Not: Sahne tek turuncu pencerede duruyor, kabın gerisi düz siyah.
-
-### vazo-kirmizi-figur.jpg
-- Kare: Renk
-- Eser: Dionysos ve alayı, kırmızı figürlü krater; Atina, Methyse Ressamı
-- Tür: özgün parça
-- Tarih: MÖ yaklaşık 450
-- Yer: The Metropolitan Museum of Art, 07.286.85
-- Bağlantı: https://www.metmuseum.org/art/collection/search/247965
-- Lisans: CC0 (kamu malı)
-- Not: Renk düzeni ters: zemin siyah, figürler kilin renginde; kaval çalan bir figür de var.
 
 ### satir-korosu.jpg
 - Kare: Süsleme
@@ -78,15 +38,17 @@ Bilet jetonu için kullanılabilir lisanslı görsel bulunamadı. Üstünde harf
 - Lisans: CC0 (kamu malı)
 - Not: Lir çalan üç koro üyesi kavalcıya yürüyor; vazoda "Panathenaia'da şarkı söyleyenler" yazıyor.
 
-### komedi-sahnesi.jpg
-- Kare: Süsleme
-- Eser: Komedi sahnesi, kırmızı figürlü krater; Güney İtalya, Dolon Ressamı
+### maske-komedi.jpg
+- Kare: Nesne
+- Eser: Pişmiş toprak komedi maskesi; Kıbrıs
 - Tür: özgün parça
-- Tarih: MÖ yaklaşık 400-390
-- Yer: The Metropolitan Museum of Art, 24.97.104
-- Bağlantı: https://www.metmuseum.org/art/collection/search/251532
+- Tarih: MÖ geç 4. - erken 3. yüzyıl
+- Yer: The Metropolitan Museum of Art, 74.51.1520
+- Bağlantı: https://www.metmuseum.org/art/collection/search/241076
 - Lisans: CC0 (kamu malı)
-- Not: Sağda ahşap sahne, figürlerin yanında Attika Yunancası yazılar var; vazo Atina'dan değil, Lucania'dan.
+- Not: Ağzı açık, hatları sade; 4,8 cm'lik minyatür, takılan maske değil.
+
+## Yedek
 
 ### yazit-hizali-harfler.jpg
 - Kare: Süsleme
@@ -107,26 +69,6 @@ Bilet jetonu için kullanılabilir lisanslı görsel bulunamadı. Üstünde harf
 - Bağlantı: https://www.loc.gov/item/94513417/
 - Lisans: Fotoğraf yaşı nedeniyle kamu malı sayılır; kütüphane sayfası açılmadığı için hak kaydı okunamadı. Aynı albümün 94513469 numaralı karesinde "No known restrictions on publication in the U.S." yazıyor
 - Not: Aslan ayaklı koltuğun ön yüzünde kazınmış yazı var, arkada basamaklar görünüyor.
-
-### maske-komedi.jpg
-- Kare: Nesne
-- Eser: Pişmiş toprak komedi maskesi; Kıbrıs
-- Tür: özgün parça
-- Tarih: MÖ geç 4. - erken 3. yüzyıl
-- Yer: The Metropolitan Museum of Art, 74.51.1520
-- Bağlantı: https://www.metmuseum.org/art/collection/search/241076
-- Lisans: CC0 (kamu malı)
-- Not: Ağzı açık, hatları sade; 4,8 cm'lik minyatür, takılan maske değil.
-
-### maske-komedi-kivircik.jpg
-- Kare: Nesne
-- Eser: Komedi maskesi; muhtemelen Attika
-- Tür: özgün parça
-- Tarih: MÖ geç 4. - 3. yüzyıl
-- Yer: The Metropolitan Museum of Art, 74.51.1519
-- Bağlantı: https://www.metmuseum.org/art/collection/search/241075
-- Lisans: CC0 (kamu malı)
-- Not: Kıvırcık saçlı ve açık ağızlı; 6,4 cm'lik minyatür, yüzeyi çatlak.
 
 ## Esin
 
